@@ -1,0 +1,59 @@
+{
+  "assets": [
+    {
+      "path": "models/mission-terminal.glb",
+      "name": "Терминал миссий",
+      "size": 3.692335,
+      "measure": "width",
+      "forward": "+z",
+      "role": "prop",
+      "collision": "none",
+      "status": "ready",
+      "textures": [
+        "models/mission-terminal.texture0.3b2f1bf37221.webp",
+        "models/mission-terminal.texture1.7f29257add62.webp",
+        "models/mission-terminal.texture2.bbc84208284f.webp",
+        "models/mission-terminal.texture3.87c8d08f67c0.webp"
+      ],
+      "hash": "725a190231a9"
+    },
+    {
+      "path": "models/strawberry-plant.glb",
+      "name": "Клубника",
+      "size": 1.29,
+      "measure": "height",
+      "forward": "+z",
+      "role": "prop",
+      "collision": "none",
+      "status": "ready",
+      "preload": false,
+      "hash": "7d54b6ebf645"
+    },
+    {
+      "path": "models/crew-girl-v2.glb",
+      "name": "Девочка — экипаж БиоСтарт",
+      "size": 1.43,
+      "measure": "height",
+      "forward": "+z",
+      "role": "player",
+      "collision": "character",
+      "status": "ready",
+      "task": "0038d848-9bf0-5a73-8234-d6eda2bcccec",
+      "preload": false,
+      "hash": "a1a2aceb6bf9"
+    },
+    {
+      "path": "models/crew-boy-v2.glb",
+      "name": "Мальчик — экипаж БиоСтарт",
+      "size": 1.45,
+      "measure": "height",
+      "forward": "+z",
+      "role": "player",
+      "collision": "character",
+      "status": "ready",
+      "task": "5233da9d-b450-5c94-b16f-ff91c840d4c2",
+      "preload": false,
+      "hash": "38ca579e4cd6"
+    }
+  ]
+}
